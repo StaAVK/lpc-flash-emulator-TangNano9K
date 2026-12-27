@@ -18,10 +18,6 @@ Tang Nano 9K. Read the marking on the original chip:
 | Parallel, 5 V, older motherboards | SST39SF020, W49F002U | **no, never connect:** the FPGA pins take 3.75 V at most | no |
 
 If your chip is not in the table, find its datasheet: it must say "LPC" and 3.3 V (3.0-3.6 V).
-
-The BIOS image must not be larger than 512 KB. Keep the original chip: with it back in the socket the motherboard works
-as before.
-
 ## 1. Connections
 
 | LPC signal | PLCC32 pin (SST49LF040) | Tang Nano 9K pin | Position on header J5 |
