@@ -47,14 +47,3 @@ Emulator:        only listens
 ```
 
 `lpcflashemu` finds the COM port by itself. Windows assigns its number, so yours may be different.
-
-## 4. Troubleshooting
-
-| Message or symptom | What to do |
-|---|---|
-| The programmer finds no cable, or there is no COM port in the Device Manager | try another cable: some only carry power. Then check the driver, see [section 1](#1-what-you-need) |
-| The programmer finds no device, or not a GW1NR-9C | unplug other FTDI adapters and check that the port with `/0/` is chosen in the *Cable Setting* window. Reconnect the board and scan again |
-| `Program failed` | the wrong type of cable: select `USB Debugger A` and write again |
-| `Verify Failed` | choose the operation without *Verify*. With it the programmer may report this error on the Tang Nano 9K even when the flash is right. The FPGA itself checks the design when it starts: if LED1 blinks, the design is good |
-| The write was interrupted, or the programmer cannot open the cable any more | disconnect the USB cable, connect it again and repeat section 2: the board can always be programmed over USB |
-| `lpcflashemu` finds the port, but no emulator answers | the FPGA contains another design: repeat section 2 |
