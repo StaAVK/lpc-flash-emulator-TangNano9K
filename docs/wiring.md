@@ -33,8 +33,6 @@ If your chip is not in the table, find its datasheet: it must say "LPC" and 3.3 
 
 <img src="images/plcc32-wiring.svg" width="690" alt="The PLCC32 socket seen from above, with the Tang Nano 9K pin for each wire">
 
-- The picture shows the socket on the motherboard from above. The bevelled corner tells how it is turned: it is between
-  pins 4 and 5. Do not turn the plug the wrong way round: the GND wire would be on +3.3 V.
 - **Do not connect VDD** (PLCC32 pins 25 and 32). The Tang Nano 9K is powered over USB; the grounds must be common, the
   supplies must not.
 - Keep the wires as short as you can.
