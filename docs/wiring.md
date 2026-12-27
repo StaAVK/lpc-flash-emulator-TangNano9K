@@ -1,7 +1,6 @@
 # Wiring
 
-The emulator needs **8 wires**: the 6 signals of an LPC cycle, reset and ground. No level shifters, no soldering on the
-Tang Nano 9K. The motherboard end is a PLCC32 plug adapter in the BIOS socket, in place of the chip.
+The emulator needs **8 wires**: the 6 signals of an LPC cycle, reset and ground.
 
 > **Resistors:** the emulator also works without them, but 22-33 Ohm are recommended in series with LCLK and with each of
 > the four LAD wires, see [section 2](#2-resistors).
