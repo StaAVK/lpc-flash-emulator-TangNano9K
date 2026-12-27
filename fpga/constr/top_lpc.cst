@@ -1,0 +1,26 @@
+// LPC bus, 3.3 V: neighbours on the header. LCLK is at the end, next to the quiet LRESET#: LAD lines beside it disturb
+// it. The pull-ups are those the LPC specification asks for on LAD (15-100 kOhm; here 22-110 kOhm). LCLK is held
+// low, LFRAME# and LRESET# high while nothing is connected.
+IO_LOC  "lpc_lclk" 29;
+IO_LOC  "lpc_lreset_n" 30;
+IO_LOC  "lpc_lad[0]" 33;
+IO_LOC  "lpc_lad[1]" 34;
+IO_LOC  "lpc_lad[2]" 40;
+IO_LOC  "lpc_lad[3]" 35;
+IO_LOC  "lpc_lframe_n" 41;
+IO_PORT "lpc_lad[0]" IO_TYPE=LVCMOS33 PULL_MODE=UP DRIVE=8;
+IO_PORT "lpc_lad[1]" IO_TYPE=LVCMOS33 PULL_MODE=UP DRIVE=8;
+IO_PORT "lpc_lad[2]" IO_TYPE=LVCMOS33 PULL_MODE=UP DRIVE=8;
+IO_PORT "lpc_lad[3]" IO_TYPE=LVCMOS33 PULL_MODE=UP DRIVE=8;
+IO_PORT "lpc_lclk" IO_TYPE=LVCMOS33 PULL_MODE=DOWN HYSTERESIS=HIGH;
+IO_PORT "lpc_lframe_n" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+IO_PORT "lpc_lreset_n" IO_TYPE=LVCMOS33 PULL_MODE=UP HYSTERESIS=HIGH;
+
+// lclk_filter, next to the pin of LCLK: its time depends on the length of the nets.
+INS_LOC "u_lclk/q_s0" R27C13[0][A];
+INS_LOC "u_lclk/clr_s0" R27C13[1][A];
+INS_LOC "u_lclk/age_0_s0" R27C12[0][A];
+INS_LOC "u_lclk/age_1_s0" R27C12[0][B];
+INS_LOC "u_lclk/age_2_s0" R27C12[1][A];
+INS_LOC "u_lclk/age_3_s0" R27C12[1][B];
+INS_LOC "u_lclk/age_4_s0" R27C12[2][A];

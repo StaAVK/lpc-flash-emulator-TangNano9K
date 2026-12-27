@@ -1,0 +1,3 @@
+# Line endings must not depend on the settings of the PC: sim.sh does not run with CRLF, .cmd files need it.
+* text=auto eol=lf
+*.cmd text eol=crlf
