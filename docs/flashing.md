@@ -1,9 +1,3 @@
-# Putting the emulator into the Tang Nano 9K
-
-The FPGA needs a *design* to become an emulator. You write it to the board once, and it stays there without power. The
-design is not the BIOS image: the image is loaded later with `lpcflashemu load`, after each power-on, see
-[cli.md](cli.md).
-
 ## 1. What you need
 
 - A Tang Nano 9K and a USB cable that carries data. The programming adapter is already on the board.
